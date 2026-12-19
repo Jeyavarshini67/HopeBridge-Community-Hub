@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EquiLink | Connecting People to Opportunity</title>
+<style>
+:root{--navy:#14213d;--purple:#6557d9;--mint:#b8f3df;--bg:#f6f7fb;--ink:#20243a}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:white;position:sticky;top:0;box-shadow:0 2px 18px #1720440b;z-index:2}
+.logo{font-size:23px;font-weight:850;color:var(--purple)}nav a{margin:0 12px;color:#555a70;text-decoration:none;font-size:14px}button,.btn{border:0;border-radius:12px;padding:12px 17px;background:var(--purple);color:white;font-weight:700;cursor:pointer;text-decoration:none}
+.hero{padding:65px 7%;background:linear-gradient(120deg,#14213d,#4e48a8);color:white;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.06;margin:12px 0}.hero p{color:#dce1ff;line-height:1.7;max-width:540px}.pill{display:inline-block;background:#ffffff20;padding:8px 12px;border-radius:30px;font-size:12px}
+.hero-card{background:#fff;color:var(--ink);padding:25px;border-radius:22px;box-shadow:0 15px 45px #0002}.hero-card h3{margin-top:0}.metric{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #eee}.metric strong{color:var(--purple)}
+section{padding:48px 7%}.heading{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap}.heading h2{font-size:30px;margin:0}.heading p{color:#6b7084;margin:8px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}.card{background:white;padding:22px;border-radius:18px;border:1px solid #ececf5;box-shadow:0 6px 20px #1d255008}.emoji{font-size:30px}.card h3{margin:12px 0 8px}.card p{color:#6b7084;line-height:1.55;font-size:14px}.tag{font-size:12px;color:#5548bd;background:#efedff;padding:6px 9px;border-radius:8px;display:inline-block}
+.panel{background:white;padding:25px;border-radius:20px;margin-top:24px;border:1px solid #eee}.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}input,select{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;background:white;font:inherit}
+.result{display:none;margin-top:16px;background:#eafaf3;padding:16px;border-radius:12px;color:#145a42;line-height:1.5}
+.opportunity{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.opportunity .btn{font-size:13px}
+footer{text-align:center;background:#14213d;color:#dce1ff;padding:30px}footer strong{color:#b8f3df}
+@media(max-width:700px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:42px}.hero-card{margin-top:10px}section{padding:38px 5%}}
+</style></head>
+<body>
+<header><div class="logo">✦ EquiLink</div><nav><a href="#hub">Opportunity Hub</a><a href="#check">Income Awareness</a><a href="#about">About</a></nav><a class="btn" href="#hub">Explore</a></header>
+<div class="hero"><div><span class="pill">SDG 1 · NO POVERTY</span><h1>One link.<br>Many opportunities.</h1><p>Discover jobs, skill training, community support and helpful resources—all in one simple, mobile-friendly hub.</p><a class="btn" style="background:#b8f3df;color:#14213d" href="#hub">Find Opportunities ↗</a></div>
+<div class="hero-card"><h3>Your opportunity journey</h3><div class="metric"><span>Find your need</span><strong>01</strong></div><div class="metric"><span>Explore resources</span><strong>02</strong></div><div class="metric"><span>Connect with support</span><strong>03</strong></div><p style="font-size:12px;color:#777">A concept prototype. Listings should be verified with official providers.</p></div></div>
+<section id="hub"><div class="heading"><div><h2>Community Opportunity Hub</h2><p>Choose a pathway to explore.</p></div></div><div class="cards">
+<div class="card"><div class="emoji">💼</div><span class="tag">Career</span><h3>Job Opportunities</h3><p>Explore job-search resources, career guidance and employment portals.</p><a class="btn" href="https://www.ncs.gov.in/" target="_blank">Explore Jobs ↗</a></div>
+<div class="card"><div class="emoji">🎓</div><span class="tag">Learn</span><h3>Skill Training</h3><p>Find learning programs to build practical and career-ready skills.</p><a class="btn" href="https://www.skillindia.gov.in/" target="_blank">Explore Training ↗</a></div>
+<div class="card"><div class="emoji">🏛️</div><span class="tag">Support</span><h3>Government Schemes</h3><p>Discover official scheme information and public support services.</p><a class="btn" href="https://www.myscheme.gov.in/" target="_blank">Find Schemes ↗</a></div>
+<div class="card"><div class="emoji">🤝</div><span class="tag">Community</span><h3>Community Help</h3><p>Connect with local organisations and community support pathways.</p><a class="btn" href="https://ngodarpan.gov.in/" target="_blank">Explore NGOs ↗</a></div>
+</div></section>
+<section id="check" style="background:#f0efff"><div class="heading"><div><h2>Income-gap awareness</h2><p>Simple self-reflection tool—not a financial or eligibility decision.</p></div></div>
+<div class="panel"><form id="form"><div class="formgrid"><div><label for="income">Monthly household income (₹)</label><input id="income" type="number" min="0" placeholder="e.g. 12000" required></div><div><label for="expenses">Monthly household expenses (₹)</label><input id="expenses" type="number" min="0" placeholder="e.g. 15000" required></div><div><label for="need">What support are you looking for?</label><select id="need"><option>Job opportunities</option><option>Skill training</option><option>Government schemes</option><option>Community support</option></select></div></div><button style="margin-top:17px">Check Awareness</button></form><div class="result" id="result"></div></div></section>
+<section id="about"><div class="heading"><div><h2>Why EquiLink?</h2><p>Aligned with SDG 1: No Poverty, and linked to SDG 4 and SDG 8.</p></div></div><div class="cards"><div class="card"><div class="emoji">🔎</div><h3>Easy discovery</h3><p>Bring scattered opportunity information into one simple place.</p></div><div class="card"><div class="emoji">📱</div><h3>Accessible design</h3><p>Mobile-friendly layout and simple language for diverse users.</p></div><div class="card"><div class="emoji">🔗</div><h3>Trusted pathways</h3><p>Direct users to official sources and organisations for details.</p></div></div></section>
+<footer><strong>EquiLink</strong> — Connecting People to Opportunity<br><small>Student concept website · SDG 1: No Poverty</small></footer>
+<script>
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();let income=Number(document.getElementById('income').value),expenses=Number(document.getElementById('expenses').value),need=document.getElementById('need').value;let gap=expenses-income;let box=document.getElementById('result');box.style.display='block';box.innerHTML=gap>0?`Your entered expenses are ₹${gap.toLocaleString('en-IN')} above income per month. Consider exploring <b>${need}</b> and checking official support resources. This is only an awareness estimate.`:`Your entered income covers the listed expenses with ₹${Math.abs(gap).toLocaleString('en-IN')} remaining. You can still explore <b>${need}</b> resources. This is only an awareness estimate.`});
+</script></body></html>
